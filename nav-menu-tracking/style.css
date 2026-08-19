@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #1d1f27;
+}
+
+.site-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.brand {
+    font-weight: 700;
+    text-decoration: none;
+    color: #1d1f27;
+}
+
+.menu-bar {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-section {
+    position: relative;
+}
+
+.section-toggle {
+    background: none;
+    border: none;
+    font: inherit;
+    cursor: pointer;
+    padding: 0.25rem 0;
+}
+
+.section-panel {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* The mega menu shows a section panel only when the visitor opens it. */
+.mega-menu .section-panel {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 12rem;
+    padding: 0.5rem;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.mega-menu .section-toggle[aria-expanded='true'] + .section-panel {
+    display: block;
+}
+
+.section-panel a {
+    display: block;
+    padding: 0.4rem 0.5rem;
+    text-decoration: none;
+    color: #1d1f27;
+}
+
+.section-panel a:hover {
+    background: #f3f4f6;
+}
+
+.mobile-toggle {
+    display: none;
+    margin-left: auto;
+    padding: 0.4rem 0.75rem;
+    font: inherit;
+    cursor: pointer;
+}
+
+.mobile-menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    padding: 2rem 1.5rem;
+}
+
+/* Show the mega menu on wide screens. Show the hamburger on narrow screens. */
+@media (max-width: 640px) {
+    .mega-menu {
+        display: none;
+    }
+
+    .mobile-toggle {
+        display: block;
+    }
+}
